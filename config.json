@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "emailsetch",
+        "uuid": 13021890,
+        "checksum": "kkwt0b"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": false,
+        "mode": "production"
+    }
+}
